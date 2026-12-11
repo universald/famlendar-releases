@@ -1,0 +1,24 @@
+{
+  "name": "Famlendar",
+  "slug": "famlendar",
+  "packageName": "com.tinkercraft.famlendar",
+  "version": "1.0.0",
+  "category": "productivity",
+  "price": "0.99",
+  "icon": "\ud83d\udcc5",
+  "description": "A family calendar where anyone adds events and everyone answers Going, Maybe or Can't, synced live across every family phone. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "famlendar.apk",
+  "networkAllow": [
+    "https://tinkercraft.xyz"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "ownerEmailSha256": "d557aef2f692d5b1f3637af8dc75488b083a16cbd4eaf90be55864f1ec3f21bc"
+}
